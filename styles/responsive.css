@@ -1,0 +1,20 @@
+@media screen and (max-width:1023px){
+    header {
+        max-width:400px;
+    }
+    main {
+        max-width:400px;
+    }
+}
+
+@media screen and (max-width:767px){
+    main .weather_container .title_wrap {
+        flex-direction: column;
+        align-items:center;
+        gap:10px;
+    }
+    main .weather_container .weather_info {
+        flex-direction:column; 
+        align-items:center;
+    }
+}

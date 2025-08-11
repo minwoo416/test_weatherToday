@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>날씨</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <script src="./scripts/weather.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header_wrap">
+            <h1>오늘의 날씨</h1>
+            <button type="button" class="refresh">날씨 새로고침</button>
+        </div>
+    </header>
+    <main>
+        <div class="weather_container">
+            <div class="title_wrap">
+                <p class="area">Seoul</p>
+                <p class="temperature">24°C</p>
+            </div>
+            <div class="weather_content">
+                <p class="weather_icon"><img src="./images/good.png" alt=""></p>
+                <p class="weather_desc">현재 날씨는 맑습니다.<br>산책하기 좋아요.</p>
+            </div>
+            <div class="weather_info">
+                <div class="info_wrap info_weather">
+                    <p>날씨</p>
+                    <p><span>맑음</span></p>
+                </div>
+                <div class="info_wrap info_temperature">
+                    <p>기온</p>
+                    <p><span>24°C</span></p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
